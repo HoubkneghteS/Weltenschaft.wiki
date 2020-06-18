@@ -4,7 +4,7 @@
 
 ***
 
-## Table of Contents
-* 
+### Table of Contents
+* [Save File Structure](https://github.com/HoubkneghteS/Weltenschaft/wiki/Weltenschaft-Save-File-Structure)
 
 Welcome to the Weltenschaft Wiki. Here contains documentation on the various features of Weltenschaft.
