@@ -1,4 +1,4 @@
-**Weltenschaft Save Files** use the `.ws` extension, and were added in 0.4.0.
+**Weltenschaft Worlds** use the `.ws` extension and the JSON format. In the program itself, the world is located in the `world` object.
 
 ## Structure
 | Item         |Type             | Default          |
@@ -15,3 +15,6 @@
 * SeaLevel is the height at which water will generate
 * Seed is the value that determines the generation of the world
 * Structures are not yet in Weltenschaft, but will be added as an array of objects
+
+## Saving/Loading
+When a file with the correct extension is loaded, Weltenschaft will attempt to parse the file as JSON. If successful, Weltenschaft will first attempt to search and repair the world file for missing data, such as a missing world seed. Once complete, this saved world will be loaded into the `world` object, and rendered.
