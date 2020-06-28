@@ -9,7 +9,7 @@
 | `seed`       | Number or String| `Math.random()`  |
 | `structures` | Array           | `[]`             |
 
-## Description
+### Description
 * Elevation is the height of the area, and is an array of rows, and it determines the height biome (mountain, valley, etc) and whether water will generate in the area
 * Humidity is also an array of rows, and determines the humidity-based biome, such as desert or forest
 * SeaLevel is the height at which water will generate
