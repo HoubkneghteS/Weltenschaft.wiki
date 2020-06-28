@@ -7,4 +7,4 @@
 Welcome to the Weltenschaft Wiki. Here contains documentation on the various features of Weltenschaft.
 
 ### Table of Contents
-* [Save File Structure](https://github.com/HoubkneghteS/Weltenschaft/wiki/Save-Files)
+* [Worlds](https://github.com/HoubkneghteS/Weltenschaft/wiki/Weltenschaft-Worlds)
