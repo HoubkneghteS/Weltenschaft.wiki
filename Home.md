@@ -4,7 +4,7 @@
 
 ***
 
-Welcome to the Weltenschaft Wiki. Here contains documentation on the various features of Weltenschaft.
+Welcome to the Weltenschaft Wiki. This wiki contains documentation on the various features of Weltenschaft.
 
 ### Table of Contents
 * [Worlds](https://github.com/HoubkneghteS/Weltenschaft/wiki/Weltenschaft-Worlds)
