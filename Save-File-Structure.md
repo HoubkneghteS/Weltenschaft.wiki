@@ -1,1 +1,0 @@
-**Weltenschaft Save Files** use the `.ws` extension. More documentation will soon follow.
