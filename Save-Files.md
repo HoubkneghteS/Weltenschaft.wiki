@@ -1,4 +1,4 @@
-**Weltenschaft Save Files** use the `.ws` extension.
+**Weltenschaft Save Files** use the `.ws` extension, and were added in 0.4.0.
 
 ## Structure
 | Item         |Type             | Default          |
