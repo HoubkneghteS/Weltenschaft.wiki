@@ -8,3 +8,4 @@ Welcome to the Weltenschaft Wiki. This wiki contains documentation on the variou
 
 ### Table of Contents
 * [Worlds](https://github.com/HoubkneghteS/Weltenschaft/wiki/Weltenschaft-Worlds)
+* [Parameters](https://github.com/HoubkneghteS/Weltenschaft/wiki/Settings-and-Parameters)
