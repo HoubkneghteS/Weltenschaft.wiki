@@ -1,0 +1,1 @@
+All parameters and settings related to the terrain generation of Weltenschaft are stored in the `params` object. More on this will be documented later.
