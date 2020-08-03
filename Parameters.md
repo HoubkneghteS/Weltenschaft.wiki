@@ -1,4 +1,4 @@
-All parameters and settings related to the terrain generation of Weltenschaft are stored in the `params` object. More on this will be documented later.
+All parameters and settings related to the terrain generation of Weltenschaft are stored in the `params` object. Params are saved to the `params.json` file.
 
 ## Structure
 | Item             |Type             | Default  | Description |
