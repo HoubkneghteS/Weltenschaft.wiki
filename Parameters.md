@@ -12,7 +12,7 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 | `biomeScale`     | Number          | 155      | Scale of humidity-based biomes |
 | `landScale`      | Number          | 100      | Scale for landforms |
 | `granularScale`  | Number          | 0.03     | Size of granular octave relative to the land and biomeScale |
-| `drawMode`       | String          | `normal` | Valid values: normal, heightmap, humidity, absolute|https://github.com/HoubkneghteS/Weltenschaft/wiki/_new
+| `drawMode`       | String          | `normal` | Valid values: normal, heightmap, humidity, absolute|
 | `roundFactor`    | Number          | 10       | To which decimal place terrain array values are rounded|
 | `waterDrawRate`  | Number          | 700      | How fast water is redrawn |
 | `retainParams`   | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
