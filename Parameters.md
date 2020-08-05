@@ -12,10 +12,10 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 | `biomeScale`     | Number          | 155      | Scale of humidity-based biomes |
 | `landScale`      | Number          | 100      | Scale for landforms |
 | `granularScale`  | Number          | 0.03     | Size of granular octave relative to the land and biomeScale |
-| `drawMode`       | String          | `normal` | Valid values: normal, heightmap, humidity, absolute|
+| `drawMode`       | String          | `normal` | Valid values: normal, heightmap, humidity, absolute|https://github.com/HoubkneghteS/Weltenschaft/wiki/_new
 | `roundFactor`    | Number          | 10       | To which decimal place terrain array values are rounded|
 | `waterDrawRate`  | Number          | 700      | How fast water is redrawn |
-| `saveLoadParams` | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
+| `retainParams`   | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
 
 ## Setting
 Most params can be changed in the settings window which is brought up with `Ctrl+E`. Some of these settings can only be found in the advanced settings submenu, however, and some are not in this window at all. These can only be changed by the console or changing `params.json`.
