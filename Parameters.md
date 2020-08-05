@@ -15,6 +15,7 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 | `drawMode`       | String          | `normal` | Valid values: normal, heightmap, humidity, absolute|
 | `roundFactor`    | Number          | 10       | To which decimal place terrain array values are rounded|
 | `waterDrawRate`  | Number          | 700      | How fast water is redrawn |
+| `saveLoadParams` | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
 
 ## Setting
 Most params can be changed in the settings window which is brought up with `Ctrl+E`. Some of these settings can only be found in the advanced settings submenu, however, and some are not in this window at all. These can only be changed by the console or changing `params.json`.
