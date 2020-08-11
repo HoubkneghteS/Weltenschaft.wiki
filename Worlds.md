@@ -11,3 +11,5 @@
 
 ## Saving/Loading
 When a file with the correct extension is loaded, Weltenschaft will attempt to parse the file as JSON. If successful, Weltenschaft will first attempt to search and repair the world file for missing data, such as a missing world seed. Once complete, this saved world will be loaded into the `world` object, and rendered.
+
+Weltenschaft Worlds can be saved and opened with `Ctrl+S` and `Ctrl+O` respectively.
