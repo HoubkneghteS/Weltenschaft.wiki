@@ -23,7 +23,8 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 
 | Item             | Default  | Description |
 |------------------|----------|-------------|
-|`cactus`          | 0.0075   | Spawn rate of cacti in deserts and savannahs |
+|`cactus`          | 0.0071   | Spawnrate of cacti in deserts and savannahs |
+|`cactusDry`       | 0.0012   | Spawnrate of cacti in dry deserts |
 
 ## Setting
 Most params can be changed in the settings window which is brought up with `Ctrl+E`. Some of these settings can only be found in the advanced settings submenu, however, and some are not in this window at all. These can only be changed by the console or changing `params.json`.
