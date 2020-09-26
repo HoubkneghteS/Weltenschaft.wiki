@@ -1,0 +1,1 @@
+**Structures **are a feature of 0.4.3 that generate after the initial perlin heightmaps. They will only generate if the `generateStructures` parameter is set to true, and their frequency is relative to the `structureWeights` param. See [Parameters](https://github.com/HoubkneghteS/Weltenschaft/wiki/Parameters) for more details.
