@@ -16,6 +16,11 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 | `roundFactor`    | Number          | 10       | To which decimal place terrain array values are rounded|
 | `waterDrawRate`  | Number          | 700      | How fast water is redrawn |
 | `retainParams`   | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
+| `generateStructures` | Boolean     | true     | Whether structures will generate (0.4.3+) |
+| `structureWeights`   | Object      | See structure weights table | This determines the spawn rate of various structures|
+
+### `structureWeights` Object
+
 
 ## Setting
 Most params can be changed in the settings window which is brought up with `Ctrl+E`. Some of these settings can only be found in the advanced settings submenu, however, and some are not in this window at all. These can only be changed by the console or changing `params.json`.
