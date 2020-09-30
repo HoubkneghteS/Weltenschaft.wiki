@@ -17,6 +17,7 @@ All parameters and settings related to the terrain generation of Weltenschaft ar
 | `waterDrawRate`  | Number          | 700      | How fast water is redrawn |
 | `retainParams`   | Boolean         | true     | Whether params are saved and loaded to the JSON file. If they aren't the defaults will be used.|
 | `generateStructures` | Boolean     | true     | Whether structures will generate (0.4.3+) |
+| `structureOffset`    | Number      | 0.5      | How far structures can be moved in the x and y direction upon generation. |
 | `structureWeights`   | Object      | See structure weights table | This determines the spawn rate of various structures. A value of 0 means the structure won't spawn and a value of 1 means a structure will spawn always given the correct circumstances|
 
 ### `structureWeights` Object
